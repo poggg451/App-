@@ -1,0 +1,28 @@
+{
+  "plans": [
+    {
+      "id": "cut",
+      "title": "Fat Loss Simple",
+      "calories": 1900,
+      "protein": 140,
+      "meals": [
+        "Greek yogurt + berries",
+        "Chicken salad wrap",
+        "Salmon, rice, veggies"
+      ],
+      "grocery": ["Yogurt", "Berries", "Chicken", "Wraps", "Salmon", "Rice", "Veggies"]
+    },
+    {
+      "id": "bulk",
+      "title": "Lean Muscle",
+      "calories": 2600,
+      "protein": 180,
+      "meals": [
+        "Eggs + oats",
+        "Turkey bowl",
+        "Beef, potatoes, broccoli"
+      ],
+      "grocery": ["Eggs", "Oats", "Turkey", "Rice", "Beef", "Potatoes", "Broccoli"]
+    }
+  ]
+}

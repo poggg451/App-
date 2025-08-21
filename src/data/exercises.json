@@ -1,0 +1,8 @@
+[
+  { "id": "squat", "name": "Bodyweight Squat", "type": "strength", "muscle": "legs", "tips": "Knees track over toes, chest up." },
+  { "id": "pushup", "name": "Push-up", "type": "strength", "muscle": "chest", "tips": "Brace core, elbows ~45°." },
+  { "id": "row", "name": "Dumbbell Row", "type": "strength", "muscle": "back", "tips": "Flat back, pull to hip." },
+  { "id": "plank", "name": "Plank", "type": "core", "muscle": "core", "tips": "Ribs down, squeeze glutes." },
+  { "id": "run", "name": "Easy Run", "type": "cardio", "muscle": "full", "tips": "Nasal breathe, relaxed pace." },
+  { "id": "mobility", "name": "Hip Opener Flow", "type": "mobility", "muscle": "hips", "tips": "Slow, controlled breathing." }
+]
